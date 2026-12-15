@@ -47,6 +47,17 @@
 
     <build>
         <finalName>onlyoffice-integration-share</finalName>
+        <!-- The AMP already installs module.properties into WEB-INF/classes; a second copy inside the JAR
+             makes Share's Module Browser list the module twice -->
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>true</filtering>
+                <excludes>
+                    <exclude>alfresco/module/*/module.properties</exclude>
+                </excludes>
+            </resource>
+        </resources>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>

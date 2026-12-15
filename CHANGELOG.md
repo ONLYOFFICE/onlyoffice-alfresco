@@ -1,5 +1,9 @@
 # Change Log
 
+## [Unreleased]
+## Changed
+- fixed bug duplicate ONLYOFFICE module in Share Module Browser
+
 ## 8.4.0
 ## Added
 - compatible with Alfresco v26.*
