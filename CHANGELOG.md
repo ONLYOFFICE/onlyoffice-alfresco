@@ -3,6 +3,7 @@
 ## [Unreleased]
 ## Changed
 - fixed bug duplicate ONLYOFFICE module in Share Module Browser
+- JWT secret is masked on the settings page
 
 ## 8.4.0
 ## Added

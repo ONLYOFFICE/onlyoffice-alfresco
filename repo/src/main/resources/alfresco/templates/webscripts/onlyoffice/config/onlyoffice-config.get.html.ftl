@@ -145,7 +145,7 @@
       <div class="control text">
          <label class="label" for="jwtsecret">${msg("onlyoffice-config.jwt-secret")}</label>
          <span class="value">
-            <input class="value" id="jwtsecret" name="url" size="35" value="${(settings['security.key'])!}" />
+            <input class="value" id="jwtsecret" name="jwtsecret" type="password" autocomplete="new-password" size="35" value="${(settings['security.key'])!}" />
          </span>
       </div>
       <div class="control text">
