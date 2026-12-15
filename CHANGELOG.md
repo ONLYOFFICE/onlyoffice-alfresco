@@ -5,6 +5,7 @@
 - fixed bug duplicate ONLYOFFICE module in Share Module Browser
 - JWT secret is masked on the settings page
 - fixed typos in es, fr and ru translations of the settings page
+- fixed bug invalid JSON in the settings web script response (format=json)
 
 ## 8.4.0
 ## Added
